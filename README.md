@@ -1,5 +1,5 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
+## DATE:09-11-2026
 
 ## AIM: 
 To create the solid model from given drawing and section the solid model
@@ -11,37 +11,47 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1. First, click on Create Sketch and select the Front Plane.
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+   <img width="225" height="225" alt="Screenshot 2026-11-27 152601" src="https://github.com/user-attachments/assets/d1271428-51b8-4db4-b72f-8cd7c5de4f16" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+2. Under Document Settings, click on Units and change the unit from mm to m.
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+     <img width="321" height="402" alt="image" src="https://github.com/user-attachments/assets/c47933bd-8be6-41da-b6f4-23dfdb808950" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
+3. Create the half-profile of the glass using the overall height 3.520, base length 1.366, 
+base thickness 0.148, stem height 1.501, and stem thickness 0.123. 
+4. Draw the curved bowl profile with an inner radius R2.113, outer radius R2.261, and 
+wall thickness 0.148. Maintain the horizontal reference distance 0.721 and vertical 
+reference distance 1.986.    
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+    <img width="260" height="340" alt="image" src="https://github.com/user-attachments/assets/0f884e6d-efba-4c6e-9512-e28ec259c065" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
+5. Construct a vertical construction line through the centre to use it as the axis of 
+revolution.
 
-7.Use extrude option to convert 3D model from sketch
+     <img width="260" height="365" alt="image" src="https://github.com/user-attachments/assets/5079b27d-25a7-452e-a9f0-c46f6e6affc4" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
+6. After completing the sketch, click on Finish Sketch.
 
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
+   <img width="107" height="80" alt="Screenshot 2026-11-30 192634" src="https://github.com/user-attachments/assets/dd68ae91-5bb7-490a-a6f1-39f1692f9948" />
 
-## INPUT:
+7. Select Revolve, choose the glass profile and vertical construction line as the axis, and 
+set the angle to 360° to create the glass structure.
 
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
+
+## SKETCHES:
+
+<img width="421" height="498" alt="image" src="https://github.com/user-attachments/assets/1f27e90c-6f68-4554-8280-5d62087c80ff" />
+
+
 
 ## OUTPUT:
+
+<img width="855" height="611" alt="Screenshot 2026-12-02 194800" src="https://github.com/user-attachments/assets/a0f0477b-e726-47f1-93ac-d4c0528bd787" />
+
+<img width="740" height="236" alt="Screenshot 2026-12-02 194853" src="https://github.com/user-attachments/assets/6eccfb7a-3d1e-4791-aed0-e80b1bf60053" />
 
 
 ## RESULT:
